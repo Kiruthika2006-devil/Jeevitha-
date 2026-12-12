@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-id="th-modified">Happy Birthday, Jeevi ❤️</title>
+<style>
+:root {
+  --pink: #f7c8d8;
+  --rose: #b84e78;
+  --deep-rose: #8f2d56;
+  --ink: #46233a;
+  --muted: #8c6278;
+  --cream: #fff9fb;
+  --glass: #ffffffea;
+  --border: #f3c6d7;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  background: radial-gradient(circle at top, #ffffff 0%, #ffe9f1 48%, #f6d3e2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px 14px 36px;
+  overflow-x: hidden;
+  position: relative;
+}
+.bg-hearts {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+.float-heart {
+  position: absolute;
+  bottom: -40px;
+  font-size: 20px;
+  opacity: 0.35;
+  animation: rise linear infinite;
+}
+@keyframes rise {
+  0% { transform: translateY(0) translateX(0) rotate(0deg) scale(0.9); opacity: 0; }
+  15% { opacity: 0.45; }
+  85% { opacity: 0.35; }
+  100% { transform: translateY(-110vh) translateX(24px) rotate(18deg) scale(1.15); opacity: 0; }
+}
+.card {
+  width: min(100%, 480px);
+  background: var(--glass);
+  backdrop-filter: blur(8px);
+  border: 1.5px solid var(--border);
+  border-radius: 28px;
+  padding: 26px 20px;
+  box-shadow: 0 20px 55px rgba(165, 75, 112, 0.16);
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+.badge-heart {
+  font-size: 38px;
+  line-height: 1;
+  margin-bottom: 6px;
+  display: inline-block;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.16); }
+}
+.step {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: var(--rose);
+  margin-bottom: 6px;
+}
+h1 {
+  font-size: clamp(28px, 7.5vw, 40px);
+  margin: 6px 0 10px;
+  color: var(--deep-rose);
+  line-height: 1.18;
+}
+h2 {
+  font-size: clamp(21px, 6vw, 26px);
+  margin: 6px 0 12px;
+  color: var(--ink);
+  line-height: 1.28;
+}
+p {
+  font-size: 17px;
+  line-height: 1.65;
+  margin: 10px 0;
+}
+.hint {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.pin-dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 18px 0 8px;
+}
+.pin-dot {
+  width: 44px;
+  height: 52px;
+  border-radius: 14px;
+  border: 1.5px solid #e6a9c1;
+  background: var(--cream);
+  display: grid;
+  place-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--deep-rose);
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+.pin-dot.filled {
+  background: #ffe3ee;
+  border-color: var(--rose);
+  transform: translateY(-2px);
+}
+.pin-error {
+  min-height: 22px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #b51f4d;
+  margin: 6px 0 10px;
+}
+.shake {
+  animation: shake 0.34s ease;
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-8px); }
+  50% { transform: translateX(8px); }
+  75% { transform: translateX(-5px); }
+}
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 280px;
+  margin: 0 auto 10px;
+}
+.key-btn {
+  border: 1px solid #f0bfd2;
+  border-radius: 16px;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  padding: 14px 0;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(184, 78, 120, 0.08);
+  transition: transform 0.1s ease, background 0.15s ease;
+  touch-action: manipulation;
+}
+.key-btn:active {
+  transform: scale(0.95);
+  background: #ffe6f0;
+}
+.key-btn.fn {
+  font-size: 15px;
+  color: var(--rose);
+  background: #fff4f8;
+}
+.option-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin: 16px 0 10px;
+  text-align: left;
+}
+.opt-btn {
+  width: 100%;
+  border: 1.5px solid #ecc0d2;
+  border-radius: 18px;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  padding: 14px 16px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.16s ease;
+  box-shadow: 0 4px 12px rgba(184, 78, 120, 0.06);
+}
+.opt-btn:hover, .opt-btn.selected {
+  background: #ffe6f0;
+  border-color: var(--rose);
+  color: var(--deep-rose);
+  font-weight: 600;
+}
+.feedback-box {
+  background: #fff2f7;
+  border: 1px dashed #e29ab7;
+  border-radius: 16px;
+  padding: 12px 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--deep-rose);
+  margin: 12px 0;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.gallery-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin: 16px 0;
+}
+.polaroid {
+  background: #ffffff;
+  border: 1px solid #f0c5d6;
+  border-radius: 20px;
+  padding: 12px 12px 16px;
+  box-shadow: 0 10px 26px rgba(165, 75, 112, 0.12);
+}
+.photo-box {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ffe6f0, #ffd4e5);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.photo-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  background: linear-gradient(135deg, #fff0f6 0%, #ffd6e6 100%);
+  color: var(--deep-rose);
+}
+.photo-fallback .big-emoji {
+  font-size: 36px;
+  margin-bottom: 6px;
+}
+.photo-fallback .file-tag {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  background: #ffffffcc;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-top: 6px;
+}
+.photo-caption {
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.letter-box {
+  background: linear-gradient(160deg, #fff9fb 0%, #ffeef5 100%);
+  border: 1.5px solid #f0bfd2;
+  border-radius: 22px;
+  padding: 20px 16px;
+  text-align: left;
+  margin: 14px 0 18px;
+  box-shadow: inset 0 0 0 1px #ffffff;
+}
+.letter-box p {
+  font-size: 16.5px;
+  line-height: 1.72;
+  margin: 0 0 14px;
+  color: var(--ink);
+}
+.letter-box p:last-child {
+  margin-bottom: 0;
+}
+.grand-banner {
+  background: linear-gradient(145deg, #fff2f7, #ffd9e8);
+  border: 1.5px solid #ebadc6;
+  border-radius: 22px;
+  padding: 22px 16px;
+  margin: 14px 0 18px;
+}
+.cake-art {
+  font-size: 48px;
+  line-height: 1.1;
+  margin: 8px 0 12px;
+  animation: pulse 2s ease-in-out infinite;
+}
+.sig-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--deep-rose);
+  margin-top: 14px;
+}
+.primary-btn {
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #c65482, #a53864);
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 14px 26px;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 8px 20px rgba(184, 78, 120, 0.32);
+  transition: transform 0.14s ease, filter 0.14s ease;
+  touch-action: manipulation;
+}
+.primary-btn:hover { filter: brightness(1.04); }
+.primary-btn:active { transform: scale(0.97); }
+.primary-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+.secondary-btn {
+  border: 1.5px solid var(--rose);
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--deep-rose);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 11px 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-left: 8px;
+  touch-action: manipulation;
+}
+.hidden { display: none !important; }
+footer {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 22px;
+}
+#confetti-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 20;
+}
+</style>
+<meta property="og:title" content="Happy Birthday, Jeevi ❤️" data-id="th-modified" ><meta name="description" content="Collection of Documents" data-id="th-modified" ><meta property="og:description" content="Collection of Documents" data-id="th-modified" ><meta property="og:image" content="https://tiiny.host/assets/logo-purple-bg.png" data-id="th-modified" ><meta property="og:image:width" content="1501" data-id="th-modified" ><meta property="og:image:height" content="1501" data-id="th-modified" ><meta property="og:image:type" content="image/png" data-id="th-modified" ><meta property="og:url" content="https://jeevi.tiiny.site/" data-id="th-modified" ><meta property="og:type" content="website" data-id="th-modified" ><script defer data-domain="jeevi.tiiny.site" src="https://analytics.tiiny.net/js/plausible.js"></script><script type="text/javascript" src="https://tiiny.host/ad-script.js"></script></head>
+<body>
+<div class="bg-hearts" id="bg-hearts" aria-hidden="true"></div>
+<canvas id="confetti-canvas"></canvas>
+
+<main class="card">
+  <!-- STAGE 1: PASSCODE LOCK (2004) -->
+  <section id="stage-lock">
+    <div class="badge-heart">🔐</div>
+    <div class="step">Secret Birthday Vault · Passcode Required</div>
+    <h1>Hey, Jeevi! 🎀</h1>
+    <p>Unakkaga oru special birthday surprise ready-aa irukku. Unlock panna passcode enter pannu!</p>
+
+    <div class="pin-dots" id="pin-dots" aria-label="4 digit passcode">
+      <div class="pin-dot" id="d0">·</div>
+      <div class="pin-dot" id="d1">·</div>
+      <div class="pin-dot" id="d2">·</div>
+      <div class="pin-dot" id="d3">·</div>
+    </div>
+    <div class="pin-error" id="pin-error"></div>
+
+    <div class="keypad">
+      <button type="button" class="key-btn" onclick="pressDigit('1')">1</button>
+      <button type="button" class="key-btn" onclick="pressDigit('2')">2</button>
+      <button type="button" class="key-btn" onclick="pressDigit('3')">3</button>
+      <button type="button" class="key-btn" onclick="pressDigit('4')">4</button>
+      <button type="button" class="key-btn" onclick="pressDigit('5')">5</button>
+      <button type="button" class="key-btn" onclick="pressDigit('6')">6</button>
+      <button type="button" class="key-btn" onclick="pressDigit('7')">7</button>
+      <button type="button" class="key-btn" onclick="pressDigit('8')">8</button>
+      <button type="button" class="key-btn" onclick="pressDigit('9')">9</button>
+      <button type="button" class="key-btn fn" onclick="clearPin()">Clear</button>
+      <button type="button" class="key-btn" onclick="pressDigit('0')">0</button>
+      <button type="button" class="key-btn fn" onclick="backspacePin()">⌫</button>
+    </div>
+
+    <div class="hint">Hint: Your birth year (4 digits) ✨</div>
+  </section>
+
+  <!-- STAGE 2: 3 CUTE MINI-GAME QUESTIONS -->
+  <section id="stage-game" class="hidden">
+    <div class="step" id="q-step">Cute Mini-Game · Question 1 of 3</div>
+    <div class="badge-heart">🎮</div>
+    <h2 id="q-title">Loading question...</h2>
+    <div class="option-list" id="q-options"></div>
+    <div class="feedback-box" id="q-feedback">Pick an answer to see what Anna says! 💕</div>
+    <button type="button" class="primary-btn" id="q-next-btn" onclick="nextQuestion()" disabled>Next →</button>
+  </section>
+
+  <!-- STAGE 3: ALL 3 ORIGINAL PHOTOS -->
+  <section id="stage-photos" class="hidden">
+    <div class="step">Memory Lane · 3 Special Photos</div>
+    <div class="badge-heart">📸</div>
+    <h2>Our Precious Memories</h2>
+
+    <div class="gallery-grid">
+      <div class="polaroid">
+        <div class="photo-box">
+          <img id="img1" src="1000400547.png" alt="Memory 1" onerror="showFallback(1)">
+          <div class="photo-fallback hidden" id="fb1">
+            <div class="big-emoji">🧚‍♀️</div>
+            <div><b>Memory 01</b></div>
+            <div class="file-tag">1000400547.png</div>
+          </div>
+        </div>
+        <div class="photo-caption">Our Cutest Angel Moment 🌸</div>
+      </div>
+
+      <div class="polaroid">
+        <div class="photo-box">
+          <img id="img2" src="1000400549.jpg" alt="Memory 2" onerror="showFallback(2)">
+          <div class="photo-fallback hidden" id="fb2">
+            <div class="big-emoji">😜</div>
+            <div><b>Memory 02</b></div>
+            <div class="file-tag">1000400549.jpg</div>
+          </div>
+        </div>
+        <div class="photo-caption">Kurumbum, Sirippum, Sandaiyum 💕</div>
+      </div>
+
+      <div class="polaroid">
+        <div class="photo-box">
+          <img id="img3" src="1000400536.jpg" alt="Memory 3" onerror="showFallback(3)">
+          <div class="photo-fallback hidden" id="fb3">
+            <div class="big-emoji">🫂</div>
+            <div><b>Memory 03</b></div>
+            <div class="file-tag">1000400536.jpg</div>
+          </div>
+        </div>
+        <div class="photo-caption">Forever My Favorite Thangachi ✨</div>
+      </div>
+    </div>
+
+    <button type="button" class="primary-btn" onclick="goStage('stage-letter')">Read Anna’s Letter 💌</button>
+  </section>
+
+  <!-- STAGE 4: EMOTIONAL LETTER FROM ANNA -->
+  <section id="stage-letter" class="hidden">
+    <div class="step">Straight From The Heart</div>
+    <div class="badge-heart">💌</div>
+    <h2>My Cutest Angel… 🥹❤️</h2>
+
+    <div class="letter-box">
+      <p>My cutest angel 🧚‍♀️💖</p>
+      <p>Enakku ava verum thangachi mattum illa... En life-la naan romba paasama paakura En Uyir. 🫂❤️</p>
+      <p>Avaloda chinna chinna sandhosham 😊, avaloda kovam 😤, ava panra kurumbuthanam 😜 ellame enakku romba pudikkum.</p>
+      <p>Sila neram avala kalaaippen, sandai poduven, kovapaduven... 🙈 Aana ava konjam neram en kooda pesaama irundha kooda, enakku edho miss panra maari irukkum. 🥺</p>
+      <p>Velila naan evlo strong-ah irundhaalum, en thangachi kashtapadra nu therinja ennaala summa irukka mudiyadhu. ❤️‍🩹</p>
+      <p>Enakku avaloda future pathi neraya aasai irukku... ✨ Ava life-la nalla irukkanum, ava aasapadra ellame kidaikkanum, yaarum avala hurt panna koodadhu. 🧿 Ava eppavum sirichikitte irukkanum. 😍</p>
+      <p>Avaloda problems ellathayum ennaala solve panna mudiyalainaalum, ava kashtathula thaniya irukka vida koodadhu nu ninaippen. 🫂</p>
+      <p>En thangachi enakku evlo mukkiyam nu vaarthaigalaala explain panna mudiyadhu da... 🥹❤️ Sila paasatha namma solli puriya vaikka mudiyadhu, adha feel panna mattum dhaan mudiyum. 💞</p>
+      <p>En thangachi enakku oru relationship mattum illa... En life-la naan eppavum izhandhuda koodadhunu ninaikkura oru azhagana bond. 🥺♾️</p>
+      <p>Ava en kooda eppavum happy-ah irukkanum, ava life-la naan eppavum oru nalla annan-ah irukkanum... ❤️</p>
+      <p>Idhu dhaan en aasai. 🫶🏻</p>
+      <p>Unnoda Paskara Anna ❤️</p>
+    </div>
+
+    <button type="button" class="primary-btn" onclick="openGrandReveal()">Open Grand Birthday Reveal 🎂</button>
+  </section>
+
+  <!-- STAGE 5: GRAND BIRTHDAY REVEAL -->
+  <section id="stage-grand" class="hidden">
+    <div class="step">Happy Birthday Celebration</div>
+    <div class="cake-art">🎂✨🎉</div>
+    <h1>Happy Birthday, Jeevi! 🎈</h1>
+
+    <div class="grand-banner">
+      <p><b>To my cutest angel 🧚‍♀️💖</b></p>
+      <p>Unna paathu sirikkura ovvoru nimishamum en life-la romba special. Always stay happy, healthy, and shining bright! 🌟</p>
+      <p>Enna nadandhaalum, un pakkathula oru annan-ah naan eppavum iruppen. 🫂❤️</p>
+      <div class="sig-text">Unnoda Paskara Anna ❤️</div>
+    </div>
+
+    <button type="button" class="primary-btn" onclick="launchConfetti()">Celebrate Again 🎉</button>
+    <button type="button" class="secondary-btn" onclick="restartAll()">Start Over ↻</button>
+  </section>
+
+  <footer>Made with endless love for Jeevi 💕</footer>
+</main>
+
+<script>
+const PASSCODE = "2004";
+let currentPin = "";
+
+const questions = [
+  {
+    q: "1. Anna unna romba kalaaichittu, konjam neram nee pesaama irundha Anna-kku eppadi irukkum?",
+    options: [
+      { text: "A. Konjam kooda kavalai illa, jolly-aa iruppaan 😎", reply: "Poi sollaadha! Konjam neram pesaama irundhaale edho miss panra maari irukkum 🥺" },
+      { text: "B. Edho miss panra maari irukkum, seekiram pesuvaa nu paappaan 🥺", reply: "Correct-aa kandupidichitta! Nee pesaama irundha enakku eppadiyo irukkum ❤️" },
+      { text: "C. Phone game vilaiyaadittu iruppaan 🎮", reply: "Illaye! Unna eppadi sirikka vaikkalama nu dhaan yosippaan 😊" }
+    ]
+  },
+  {
+    q: "2. Un kurumbuthanam 😜 and kovam 😤 pathi Anna-oda real feeling enna?",
+    options: [
+      { text: "A. Ellame enakku romba pudikkum, adhu dhaan en thangachi 🥰", reply: "100% true! Un kovam kooda enakku romba cute-aa dhaan theriyum 💕" },
+      { text: "B. Romba thollai panra maari irukkum 🙄", reply: "Thollai illa da kutty, adhu illaatti life-la fun-eh irukkaadhu 😜" },
+      { text: "C. Secret-aa notebook-la ezhudhi vaippaan 📓", reply: "Haha! Ellam en manasula dhaan badhrama irukku ❤️" }
+    ]
+  },
+  {
+    q: "3. Un life-la oru problem vandha, Anna-oda first promise enna?",
+    options: [
+      { text: "A. Nee kashtathula thaniya irukka vida maatten, kooda nippen 🫂", reply: "Eppavum! Velila strong-aa irundhaalum unakkaga naan eppavum iruppen ❤️" },
+      { text: "B. Olinjippaan 🙈", reply: "Never! Un smile dhaan enakku mukkiyam 🥹" },
+      { text: "C. Jokes solli unna sirikka vaippaan 😄", reply: "Adhuvum pannuven, aana un kooda eppavum strong-aa nippen 🫶🏻" }
+    ]
+  }
+];
+
+let qIndex = 0;
+let qAnswered = [false, false, false];
+
+function initHearts() {
+  const wrap = document.getElementById("bg-hearts");
+  const emojis = ["💗", "💖", "🌸", "✨", "💕", "🧚‍♀️"];
+  for (let i = 0; i < 14; i++) {
+    const el = document.createElement("div");
+    el.className = "float-heart";
+    el.textContent = emojis[i % emojis.length];
+    el.style.left = ((i * 7.3) % 94) + "%";
+    el.style.fontSize = (16 + (i % 4) * 5) + "px";
+    el.style.animationDuration = (8 + (i % 5) * 2.2) + "s";
+    el.style.animationDelay = (i * 0.65) + "s";
+    wrap.appendChild(el);
+  }
+}
+
+function renderPin() {
+  for (let i = 0; i < 4; i++) {
+    const dot = document.getElementById("d" + i);
+    if (i < currentPin.length) {
+      dot.textContent = currentPin[i];
+      dot.classList.add("filled");
+    } else {
+      dot.textContent = "·";
+      dot.classList.remove("filled");
+    }
+  }
+}
+
+function pressDigit(d) {
+  if (currentPin.length >= 4) return;
+  document.getElementById("pin-error").textContent = "";
+  currentPin += d;
+  renderPin();
+  if (currentPin.length === 4) {
+    setTimeout(checkPin, 180);
+  }
+}
+
+function backspacePin() {
+  document.getElementById("pin-error").textContent = "";
+  currentPin = currentPin.slice(0, -1);
+  renderPin();
+}
+
+function clearPin() {
+  document.getElementById("pin-error").textContent = "";
+  currentPin = "";
+  renderPin();
+}
+
+function checkPin() {
+  if (currentPin === PASSCODE) {
+    goStage("stage-game");
+    renderQuestion();
+  } else {
+    const dots = document.getElementById("pin-dots");
+    dots.classList.remove("shake");
+    void dots.offsetWidth;
+    dots.classList.add("shake");
+    document.getElementById("pin-error").textContent = "Thappu passcode! Hint: 2004 try pannu 😉";
+    currentPin = "";
+    renderPin();
+  }
+}
+
+function goStage(stageId) {
+  const ids = ["stage-lock", "stage-game", "stage-photos", "stage-letter", "stage-grand"];
+  ids.forEach(id => {
+    document.getElementById(id).classList.toggle("hidden", id !== stageId);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function renderQuestion() {
+  const item = questions[qIndex];
+  document.getElementById("q-step").textContent = `Cute Mini-Game · Question ${qIndex + 1} of ${questions.length}`;
+  document.getElementById("q-title").textContent = item.q;
+  document.getElementById("q-feedback").textContent = "Pick an answer to see what Anna says! 💕";
+  document.getElementById("q-next-btn").disabled = !qAnswered[qIndex];
+  document.getElementById("q-next-btn").textContent = qIndex === questions.length - 1 ? "See Our 3 Photos 📸" : "Next →";
+
+  const list = document.getElementById("q-options");
+  list.innerHTML = "";
+  item.options.forEach((opt) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "opt-btn";
+    btn.textContent = opt.text;
+    btn.onclick = () => {
+      list.querySelectorAll(".opt-btn").forEach(b => b.classList.remove("selected"));
+      btn.classList.add("selected");
+      document.getElementById("q-feedback").textContent = opt.reply;
+      qAnswered[qIndex] = true;
+      document.getElementById("q-next-btn").disabled = false;
+    };
+    list.appendChild(btn);
+  });
+}
+
+function nextQuestion() {
+  if (qIndex < questions.length - 1) {
+    qIndex++;
+    renderQuestion();
+  } else {
+    goStage("stage-photos");
+  }
+}
+
+function showFallback(num) {
+  const img = document.getElementById("img" + num);
+  const fb = document.getElementById("fb" + num);
+  if (img) img.style.display = "none";
+  if (fb) fb.classList.remove("hidden");
+}
+
+function openGrandReveal() {
+  goStage("stage-grand");
+  launchConfetti();
+}
+
+function restartAll() {
+  currentPin = "";
+  renderPin();
+  qIndex = 0;
+  qAnswered = [false, false, false];
+  document.getElementById("pin-error").textContent = "";
+  goStage("stage-lock");
+}
+
+/* Confetti engine */
+const canvas = document.getElementById("confetti-canvas");
+const ctx = canvas.getContext("2d");
+let particles = [];
+let animId = null;
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+window.addEventListener("resize", resizeCanvas);
+resizeCanvas();
+
+function launchConfetti() {
+  const colors = ["#ff5d9e", "#ffb3d1", "#ffd166", "#c77dff", "#ff758f", "#ffffff"];
+  particles = [];
+  for (let i = 0; i < 120; i++) {
+    particles.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * canvas.height * 0.6,
+      w: 6 + Math.random() * 8,
+      h: 4 + Math.random() * 6,
+      vx: (Math.random() - 0.5) * 3.2,
+      vy: 2.2 + Math.random() * 4.2,
+      rot: Math.random() * Math.PI * 2,
+      vRot: (Math.random() - 0.5) * 0.16,
+      color: colors[i % colors.length]
+    });
+  }
+  if (!animId) tickConfetti();
+}
+
+function tickConfetti() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => {
+    p.x += p.vx;
+    p.y += p.vy;
+    p.rot += p.vRot;
+    ctx.save();
+    ctx.translate(p.x, p.y);
+    ctx.rotate(p.rot);
+    ctx.fillStyle = p.color;
+    ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+    ctx.restore();
+  });
+  particles = particles.filter(p => p.y < canvas.height + 30);
+  if (particles.length > 0) {
+    animId = requestAnimationFrame(tickConfetti);
+  } else {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    animId = null;
+  }
+}
+
+initHearts();
+renderPin();
+</script>
+</body>
+</html>
